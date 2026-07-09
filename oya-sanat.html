@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta http-equiv="content-type" content="text/html; charset=utf-8" />
+    <meta name="format-detection" content="telephone=no" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, minimal-ui"/>
+
+    <!-- fonts collection 8 -->
+    <link href='https://fonts.googleapis.com/css?family=Inconsolata:400,700' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Droid+Serif:400italic,700italic' rel='stylesheet' type='text/css'>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css" />
+    <link href="css/bootstrap.extension.css" rel="stylesheet" type="text/css" />
+    <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css" />
+    <link href="css/style.css" rel="stylesheet" type="text/css" />
+    <link href="css/swiper.css" rel="stylesheet" type="text/css" />
+    <link href="css/simplelightbox.css" rel="stylesheet" type="text/css" />
+    <!--[if lt IE 9]>
+        <link rel="stylesheet" type="text/css" href="css/ie8-and-down.css" />
+    <![endif]-->
+    <!--[if IE 9]>
+        <link href="css/ie9.css" rel="stylesheet" type="text/css" />
+    <![endif]-->
+        <link rel="shortcut icon" href="img/favicon.ico" />
+        <title>Oya Özgüç Aksoy Anısına</title>
+        <style>
+  .fa-beat {
+            animation:fa-beat 5s ease infinite;
+        }
+        @keyframes fa-beat {
+            0% {
+                transform:scale(1);
+            }
+            5% {
+                transform:scale(1.25);
+            }
+            20% {
+                transform:scale(1);
+            }
+            30% {
+                transform:scale(1);
+            }
+            35% {
+                transform:scale(1.25);
+            }
+            50% {
+                transform:scale(1);
+            }
+            55% {
+                transform:scale(1.25);
+            }
+            70% {
+                transform:scale(1);
+            }
+        }
+        .heart {
+            color:red;
+        }
+            * {
+              box-sizing: border-box;
+          }
+
+
+          .main {
+              display: flex;
+              flex-wrap: wrap;
+              padding: 0 15px;
+          }
+          .column {
+              flex: 33.3%;
+              max-width: 33.3%;
+              padding: 0 4px;
+          }
+          .column #size {
+              margin-top: 8px;
+              vertical-align: middle;
+              width:100%;
+              cursor:pointer;
+          }
+          .column img {
+              opacity: 0.9;
+          }
+          .column img:hover {
+              transform: scale(1.1);
+              transition: transform .2s;
+              opacity: 1;
+          }
+          @media screen and (max-width: 800px) {
+              .column {
+                -ms-flex: 50%;
+                flex: 50%;
+                max-width: 50%;
+                transition: transform .2s;
+            }
+        }
+        @media screen and (max-width: 600px) {
+          .column {
+            -ms-flex: 100%;
+            flex: 100%;
+            max-width: 100%;
+            transition: transform .2s;
+        }
+    }
+    .credits{
+      margin-top:50px;
+      padding:20px;
+      background:white;
+      border-radius:5px;
+      width:450px;
+      text-align:center;
+      color:gray;
+  }
+  a {
+      color:#000000;
+      text-decoration:none;
+      font-family: 'Quicksand', sans-serif;
+  }
+  a:hover{
+      color:#006;
+  }
+</style>
+</head>
+<body class="fonts-8">
+
+    <!-- LOADER -->
+    <div id="loader-wrapper"></div>
+
+    <div class="overlay frame" data-rel="1">
+        <div class="animation-wrapper full-size"></div>
+        <div class="content-wrapper full-size">
+            <div class="overlay-cell-align">
+                <div class="cell-view page-height">
+                    <div class="container">
+                        <div class="row">
+                            <div class="col-sm-12">
+
+                                <nav class="text-center single-column clearfix">
+                                    <ul>
+                                        <li class="active"><a href="index.html">Home</a></li>
+                                        <li><a href="oya-sanat.html">Oya'nın Fırçasından</a></li>
+                                        <li><a href="oya-ani.html">Oya'nın Anılarından</a></li>
+                                        <li><a href="oya-koru.html">Oya'nın Korusu</a></li>
+                                        <li><a href="oya-mektup">Oya'nın Mektupları</a></li>
+
+                                    </ul>
+                                </nav>
+
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <a class="button-close"></a>
+        </div>
+    </div>
+
+    <div id="content-block">
+        <!-- HEADER -->
+        <header class="type-4 fixed white">
+            <div class="wide-container-fluid">
+                <div class="row">
+                    <div class="col-xs-6 col-sm-12 col-xs-text-left col-sm-text-center">
+                        <a class="logo" href="index.html">  <img src="info/oya_art_images/oya_logo.png" style="max-height: 300px; width: 300px;" alt="" /></a>
+                    </div>
+                    <div class="col-xs-6 text-right visible-xs">
+                        <div class="hamburger-icon open-overlay" data-rel="1">
+                            <span></span>
+                            <span></span>
+                            <span></span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="close-layer toggle-visibility"><div class="button-close"></div></div>
+        </header>
+
+        <nav class="homepage-4-slider-navigation left hidden-xs text-center">
+            <div class="rotate">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <a class="mouseover-simple" href="oya-sanat.html">OYA'NIN FIRÇASINDAN</a>
+                    </div>
+                    <div class="col-sm-6">
+                        <a class="mouseover-simple" href="oya-ani.html">OYA'NIN ANILARINDAN</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <nav class="homepage-4-slider-navigation right hidden-xs text-center">
+            <div class="rotate">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <a class="mouseover-simple" href="oya-koru.html">OYA'NIN KORUSUNA DAİR</a>
+                    </div>
+                    <div class="col-sm-6">
+                        <a class="mouseover-simple" href="oya-mektup.html">OYA'NIN MEKTUBU</a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+
+        <div class="wide-container-fluid wide-paddings">
+            <div class="header-empty-space"></div>
+            <div class="empty-space col-xs-b55 col-sm-b110"></div>
+
+            <div class="row">
+                <div class="col-md-6 col-md-offset-3 text-center">
+                    <div class="h2"><b>OYA'NIN FIRÇASINDAN</b></div>
+                    <div class="empty-space col-xs-b15"></div>
+                    <div class="simple-article large grey">“Resim, kişiliğimin sonsuz süren bir dakikasıdır.”  - Salvador Dali</div>
+                </div>
+            </div>
+
+            <div class="empty-space col-xs-b30 col-sm-b60"></div>
+
+
+
+            <div class="empty-space col-xs-b30 col-sm-b60"></div>
+
+            <div class="portfolio-2">
+                <div class="grid-sizer"></div>
+                <div class="main">
+                    <div class="column">
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;" style="margin: 5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim25.jpg" style="background-image: url(info/oya_art_images/Resim25.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim25.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim26.jpg" style="background-image: url(info/oya_art_images/Resim26.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim26.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim27.jpg" style="background-image: url(info/oya_art_images/Resim27.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim27.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim1.jpg" style="background-image: url(info/oya_art_images/Resim1.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim1.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim2.jpg" style="background-image: url(info/oya_art_images/Resim2.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim2.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim3.jpg" style="background-image: url(info/oya_art_images/Resim3.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim3.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim4.jpg" style="background-image: url(info/oya_art_images/Resim4.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim4.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim5.jpg" style="background-image: url(info/oya_art_images/Resim5.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim5.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim6.jpg" style="background-image: url(info/oya_art_images/Resim6.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim6.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim28.jpg" style="background-image: url(info/oya_art_images/Resim28.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim28.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim7.jpg" style="background-image: url(info/oya_art_images/Resim7.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim7.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim8.jpg" style="background-image: url(info/oya_art_images/Resim8.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim8.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim9.jpg" style="background-image: url(info/oya_art_images/Resim9.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim9.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim10.jpg" style="background-image: url(info/oya_art_images/Resim10.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim10.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim11.jpg" style="background-image: url(info/oya_art_images/Resim11.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim11.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim12.jpg" style="background-image: url(info/oya_art_images/Resim12.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim12.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim13.jpg" style="background-image: url(info/oya_art_images/Resim13.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim13.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim14.jpg" style="background-image: url(info/oya_art_images/Resim14.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim14.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim15.jpg" style="background-image: url(info/oya_art_images/Resim15.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim15.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                    <div class="column">
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim16.jpg" style="background-image: url(info/oya_art_images/Resim16.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim16.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim17.jpg" style="background-image: url(info/oya_art_images/Resim17.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim17.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim18.jpg" style="background-image: url(info/oya_art_images/Resim18.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim18.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim19.jpg" style="background-image: url(info/oya_art_images/Resim19.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim19.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim20.jpg" style="background-image: url(info/oya_art_images/Resim20.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim20.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim21.jpg" style="background-image: url(info/oya_art_images/Resim21.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim21.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim22.jpg" style="background-image: url(info/oya_art_images/Resim22.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim22.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim23.jpg" style="background-image: url(info/oya_art_images/Resim23.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim23.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                        <div class="portfolio-landing-entry-1" style="margin:5px auto;">
+                            <a class="mouseover poster-3d lightbox" data-offset="5" href="info/oya_art_images/Resim24.jpg" style="background-image: url(info/oya_art_images/Resim24.jpg); padding-bottom: 0px;">
+                                <img src="info/oya_art_images/Resim24.jpg" alt="" style="width: -webkit-fill-available;visibility: hidden;">
+                                <span class="layer-1 full-size" data-offset="10">
+                                    <span class="mouseover-helper-frame"></span>
+                                </span>
+                                <span class="layer-1 full-size" data-offset="20">
+                                    <span class="mouseover-helper-icon"></span>
+                                </span>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+
+            </div>
+
+            <div class="empty-space col-xs-b15"></div>
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="type-2 light">
+            <div class="wide-container-fluid">
+                <div class="row">
+                    <div class="col-md-6 col-xs-text-center col-md-text-left col-sm-b10 col-md-b0">
+                        <div class="copyright">
+                            <div class="simple-article small grey">
+                                © 2024 All rights reserved .
+                                <div class="developed-by">Development with <i class="fa fa-heartbeat fa-beat"></i> by <a href="https://ripondone.com" target="blank">RipondoneSolutions.</a></div>
+                            </div>
+                        </div>
+                        <div class="empty-space col-xs-b20 col-md-b0"></div>
+                    </div>
+                    <div class="col-md-6 col-xs-text-center col-md-text-right">
+                        <div class="follow style-1">
+                            <span class="title"><a href="./oyanin-korusuna-katkilar.html">Oyanın Korusuna Katkıda Bulunanlar:</span></a>
+                            <a class="entry" href="./oyanin-korusuna-katkilar.html" style="color: #2b542c"><i class="fa fa-tree fa-beat" style="--fa-animation-duration: 2s;color: #2b542c"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+    </div>
+
+    <script src="js/jquery-2.1.4.min.js"></script>
+    <script src="js/swiper.jquery.min.js"></script>
+    <script src="js/jquery.mousewheel.min.js"></script>
+    <script src="js/global.js"></script>
+
+    <script src="js/isotope.pkgd.min.js"></script>
+    <script>
+        $(function(){
+            $(window).load(function(){
+
+                var $container = $('.sorting-container').isotope({
+                    itemSelector: '.sorting-item',
+                    masonry: {
+                        columnWidth: '.grid-sizer'
+                    }
+                });
+
+                $('.sorting-menu a').click(function() {
+                    if($(this).hasClass('active')) return false;
+                    $(this).parent().parent().find('.active').removeClass('active');
+                    $(this).addClass('active');
+                    $(this).closest('.sorting-menu').find('.responsive-filtration-title .text').text($(this).text());
+                    var filterValue = $(this).attr('data-filter');
+                    $container.isotope({ filter: filterValue });
+                });
+
+            });
+        });
+    </script>
+
+    <script src="js/parallax.jquery.js"></script>
+    <script>
+        $(function(){
+            $('.poster-3d').parallax({
+                shadow: true,
+                shine: true
+            });
+        });
+    </script>
+
+    <script src="js/simple-lightbox.min.js"></script>
+    <script>
+        $(function(){
+            var lightbox = $('.lightbox').simpleLightbox({
+                disableScroll: false
+            });
+        });
+    </script>
+
+
+</body>
+</html>

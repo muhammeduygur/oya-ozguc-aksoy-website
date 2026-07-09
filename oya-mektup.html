@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta http-equiv="content-type" content="text/html; charset=utf-8"/>
+    <meta name="format-detection" content="telephone=no"/>
+    <meta name="apple-mobile-web-app-capable" content="yes"/>
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1, maximum-scale=1.0, user-scalable=no, minimal-ui"/>
+
+    <!-- fonts collection 8 -->
+    <link href='https://fonts.googleapis.com/css?family=Inconsolata:400,700' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Montserrat:400,700' rel='stylesheet' type='text/css'>
+    <link href='https://fonts.googleapis.com/css?family=Droid+Serif:400italic,700italic' rel='stylesheet'
+          type='text/css'>
+
+    <link href="css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+    <link href="css/bootstrap.extension.css" rel="stylesheet" type="text/css"/>
+    <link href="css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+    <link href="css/style.css" rel="stylesheet" type="text/css"/>
+    <link href="css/swiper.css" rel="stylesheet" type="text/css"/>
+    <link href="css/simplelightbox.css" rel="stylesheet" type="text/css"/>
+    <!--[if lt IE 9]>
+    <link rel="stylesheet" type="text/css" href="css/ie8-and-down.css"/>
+    <![endif]-->
+    <!--[if IE 9]>
+    <link href="css/ie9.css" rel="stylesheet" type="text/css"/>
+    <![endif]-->
+    <link rel="shortcut icon" href="img/favicon.ico"/>
+    <title>Oya Özgüç Aksoy Anısına</title>
+    <style>
+  .fa-beat {
+            animation:fa-beat 5s ease infinite;
+        }
+        @keyframes fa-beat {
+            0% {
+                transform:scale(1);
+            }
+            5% {
+                transform:scale(1.25);
+            }
+            20% {
+                transform:scale(1);
+            }
+            30% {
+                transform:scale(1);
+            }
+            35% {
+                transform:scale(1.25);
+            }
+            50% {
+                transform:scale(1);
+            }
+            55% {
+                transform:scale(1.25);
+            }
+            70% {
+                transform:scale(1);
+            }
+        }
+        .heart {
+            color:red;
+        }
+        * {
+            box-sizing: border-box;
+        }
+
+
+        .main {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 0 15px;
+        }
+
+        .column {
+            flex: 33.3%;
+            max-width: 33.3%;
+            padding: 0 4px;
+        }
+
+        .column #size {
+            margin-top: 8px;
+            vertical-align: middle;
+            width: 100%;
+            cursor: pointer;
+        }
+
+        .column img {
+            opacity: 0.9;
+        }
+
+        .column img:hover {
+            transform: scale(1.1);
+            transition: transform .2s;
+            opacity: 1;
+        }
+
+        @media screen and (max-width: 800px) {
+            .column {
+                -ms-flex: 50%;
+                flex: 50%;
+                max-width: 50%;
+                transition: transform .2s;
+            }
+        }
+
+        @media screen and (max-width: 600px) {
+            .column {
+                -ms-flex: 100%;
+                flex: 100%;
+                max-width: 100%;
+                transition: transform .2s;
+            }
+        }
+
+        .credits {
+            margin-top: 50px;
+            padding: 20px;
+            background: white;
+            border-radius: 5px;
+            width: 450px;
+            text-align: center;
+            color: gray;
+        }
+
+        a {
+            color: #000000;
+            text-decoration: none;
+            font-family: 'Quicksand', sans-serif;
+        }
+
+        a:hover {
+            color: #006;
+        }
+    </style>
+</head>
+<body class="fonts-8">
+
+<!-- LOADER -->
+<div id="loader-wrapper"></div>
+
+<div class="overlay frame" data-rel="1">
+    <div class="animation-wrapper full-size"></div>
+    <div class="content-wrapper full-size">
+        <div class="overlay-cell-align">
+            <div class="cell-view page-height">
+                <div class="container">
+                    <div class="row">
+                        <div class="col-sm-12">
+
+                            <nav class="text-center single-column clearfix">
+                                <ul>
+                                    <li class="active"><a href="index.html">Home</a></li>
+                                    <li><a href="oya-sanat.html">Oya'nın Fırçasından</a></li>
+                                    <li><a href="oya-ani.html">Oya'nın Anılarından</a></li>
+                                    <li><a href="oya-koru.html">Oya'nın Korusu</a></li>
+                                    <li><a href="oya-mektup.html">Oya'nın Mektupları</a></li>
+
+                                </ul>
+                            </nav>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <a class="button-close"></a>
+    </div>
+</div>
+
+<div id="content-block">
+    <!-- HEADER -->
+    <header class="type-4 fixed white">
+        <div class="wide-container-fluid">
+            <div class="row">
+                <div class="col-xs-6 col-sm-12 col-xs-text-left col-sm-text-center">
+                    <a class="logo" href="index.html"> <img src="info/oya_art_images/oya_logo.png"
+                                                            style="max-height: 300px; width: 300px;" alt=""/></a>
+                </div>
+                <div class="col-xs-6 text-right visible-xs">
+                    <div class="hamburger-icon open-overlay" data-rel="1">
+                        <span></span>
+                        <span></span>
+                        <span></span>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="close-layer toggle-visibility">
+            <div class="button-close"></div>
+        </div>
+    </header>
+
+    <nav class="homepage-4-slider-navigation left hidden-xs text-center">
+        <div class="rotate">
+            <div class="row">
+                <div class="col-sm-6">
+                    <a class="mouseover-simple" href="oya-sanat.html">OYA'NIN FIRÇASINDAN</a>
+                </div>
+                <div class="col-sm-6">
+                    <a class="mouseover-simple" href="oya-ani.html">OYA'NIN ANILARINDAN</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <nav class="homepage-4-slider-navigation right hidden-xs text-center">
+        <div class="rotate">
+            <div class="row">
+                <div class="col-sm-6">
+                    <a class="mouseover-simple" href="oya-koru.html">OYA'NIN KORUSUNA DAİR</a>
+                </div>
+                <div class="col-sm-6">
+                    <a class="mouseover-simple" href="oya-mektup.html">OYA'NIN MEKTUBU</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <div class="wide-container-fluid wide-paddings" style="padding-bottom: 200px;">
+        <div class="row">
+            <div class="col-md-10 col-md-offset-1">
+                <div class="column-indent">
+                    <div class="header-empty-space"></div>
+                    <div class="empty-space col-xs-b55 col-sm-b110"></div>
+                    <div class="row">
+                        <div class="col-md-6 col-md-offset-3 text-center">
+                            <div class="h2"><b>Oyanın Mektupları</b></div>
+                            <div class="empty-space col-xs-b15"></div>
+                            <div class="simple-article large grey text-center">
+                                Kalem kendini eritir sadece birşeyler karalamak için.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="empty-space col-xs-b55 col-sm-b110"></div>
+                    <div class="simple-article large grey">
+                        <img src="info/oya_images/F2.jpg" alt="" style="width: -webkit-fill-available;">
+                    </div>
+                </div>
+                <div class="empty-space col-xs-b40"></div>
+                <div class="simple-article small grey text-center blog-light-color">Oya' dan Irmağ' a Mektup</div>
+                <div class="simple-article grey">
+                    <p class="typewriter">
+                    <span id="text1" style="background: none;">
+Canım kızım,<br/>
+Sana neredeyse bir yıldır uzun, uzun yazmak istiyorum... Hani şu söz var ya;
+
+“SÖZ UÇAR, YAZI KALIR” diyen, işte bu nedenle yazmak istiyorum.
+Eğer bu yazdıklarımı saklayabilir ve zaman zaman açıp okursan beni çok mutlu edersin birtanem....
+Şu sıralarda ikimiz de zor bir dönem geçiriyoruz... Yıllar öyle çabuk akıp gidiyor ki Irmuşum,
+gerçekten bir düş gibi... Ben aslında belki de sandığının aksine yaşama çok bağlı bir insanım
+ve neredeyse artık yarım asırlık bir insan oldum, söylemesi bile garip. Vücudum değişiyor,
+hormonlarım artık çalışmıyor,sevdiğim benden büyük insanlar bir bir hayata veda ediyor ve
+galiba benim de bir 50 senem daha yok, oysa geçen seneleri hiç anlamadım ki bebeğim...
+Kısacası kafam biraz karışık, haleti ruhiyem de bir iyi bir kötü ama geçecek biliyorum. Bu biraz
+neye benziyor biliyor musun ergenlik dönemine, o kadar olmasa bile hırpalayıcı gene de ...
+yaşamında yazın son günlerindesin ağustos ayı gibi yani, eylüle az kalmış ama sonbahar da
+güzeldir sıcak renkleri vardır değil mi, sanki daha dingindir ilkyazdan... Tabii ilkyaz kadar neşeli
+ve canlı değildir ya da yaz kadar hareketli ve sıcak... Sen yaza yaklaşıyorsun canım Allah
+kolaylık versin. Kısacası bitanem mevsimler değişmekte ikimiz için de.
+Sana bakıyorum da, artık karşımda genç bir kadın görüyorum. Çok güzel, duyarlı ve kırılgan
+biraz pişmanlık dolu, biraz bocalayan ama önünde koca bir yaşam uzananan ve aslında
+bundan sonra biçimlenecek ve yönünü çizecek olan...
+Hatalar güzeldir canım yavrum, hatalarını sev, çünkü onlar seni ileriye daha güzel anlara taşır
+bunu hiç unutma. Hem bazen hata gibi görünen şeyler aslında doğru olanlar olabilir, bil ki
+zaman en iyi hakemdir... sakınman gereken hata yapmak değil birtanem, aynı hataları sürekli
+yinelemek....
+Yaşam bize sunulmuş bir armağandır ve seçimlerimizle onu biçimlendiririz, hatalarımız sa bizi
+olgunlaştırarak yaşamı fark etmememizi sağlar...
+Anneliği bana sunulan değerli bir armağan olarak düşündüm hep ama biraz ürkütücü, biraz
+yorucu. Çünkü rehberin olacaktım senin, hem yol gösterecek, hem destekleyecektim ve bunları
+yaparken de kendi egoma yenik düşmemeye çalışacaktım.Kendimi çok yetersiz hissetiğim
+zamanlar oldu, niye anne oldum ki beceremiyorum işte, ona hiç yardım edemiyorum işte
+dediğim anlar oldu, çok hatalı yaklaşımlarım ve pişmanlıklarım oldu ama anneyim işte anneyim
+ve insanım, herkes gibi, sadece insanım ve elimden gelenin en iyisini yapmaya uğraşıyorum,
+tek bildiğim aslında seni canımdan çok sevdiğim ve neden bu kadar çok sevdiğimi de
+bilmiyorum... demek ki diyorum bu annelik yürek işi, o yüzden “yüreğimin götürdüğü” yere
+gidiyorum. Sana bakınca da ben bu işi kıvırmışım be deyip gurur duyuyorum canım yavrum...
+Deneyimlerimden yaşamın püf noktası sayılabilecek bazı çıkarımlarım oldu ki bunları seninle
+paylaşmaktan çok hoşlanıyorum ama fazla da kafanı ütülemek istemiyorum kuşum gene de bir
+kez daha yineleyeceğim sanırım:<br/>
+• Kıskançlık başta olmak üzere bütün olumsuz duygularla mutlaka savaş, oların yarattığı
+negatif enerji insanı çok güçsüz ve savunmasız bırakıyor çünkü...<br/>
+• Önce kendini affet sonra başkalarını...<br/>
+• Kendini hep kendinle kıyasla, çünkü her insan eşsizdir<br/>
+• Gülmeyi sev, biliyorsunki canlılar içinde tek gülebilen insandır ve bu büyük bir
+ayrıcalıktır.. kahkahaları koyver gitsin bebeğim...<br/>
+• Ağlamak ta güzeldir,çok olmasın ama!<br/>
+• En büyük kurnazlık dürüstlüktür<br/>
+• Veee son olarak yaşam çok değerli bir armağandır farketmek gerek....<br/>
+Sen şu anda yaşam macerasına bodoslama girmek üzeresin, ben de artık sonbaharımın
+dinginliğini yaşamak istiyorum, bu yüzden lise yıllarındaki kadar fiziksel anlamda destek
+olamıyorum sana ama manen hep yanında olduğumu ve göçüp gidene kadar da yanında
+olacağımı bilmeni istiyorum. Kendinle ilgili kararlar artık sana ait, çünkü seni en iyi sen
+biliyorsun, başarılarını, hatalarını en iyi sen değerlendirebilirsin. Kendine karşı dürüst ve
+tarafsız ama aynı zamanda da hoşgörülü olmayı unutma bir tanem...
+Beni de hoşgör canım, “sonbaharıma” alışmaya çalışıyorum, ah bi de kışı var bunun
+umarım mevsimler değiştiğinde ta ki mevsimsizliğe kadar sen ve baban yanımda olursunuz
+ve umarım abuk subuk hastalıklar bulup da sizleri üzüp, yük olmam ve en büyük dileğim
+benim gibi sonbaharlara filan geldiğinde mutlu bir hayatım var demen tıpkı şimdi benim
+dediğim gibi...tabii bir de anacığım da böyle derdi diyerek beni anımsaman canım, işte
+hayat bu bebeğim, bu kadar yalın, kolay-zor,güzel ama bazen acılı kısacası çok ironik tıpkı
+biz insanlar gibi...
+Seni çok seviyorum...
+Annen.<br/>
+                    </span>
+                    </p>
+
+                    <br>
+                    <div class="column-indent" style="padding-bottom: 100px;">
+                        <div class="row" style="display: flex;">
+                            <div class="col-xs-4" style="flex: 1;">
+                                <video loop autoplay muted controls style="width: 100%" class="simple-article">
+                                    <source src="info/oya_videolar/video-1-kisa.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="col-xs-4" style="flex: 1;">
+                                <video loop autoplay muted controls style="width: 100%">
+                                    <source src="info/oya_videolar/video-2.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                            <div class="col-xs-4" style="flex: 1;">
+                                <video loop autoplay muted controls style="width: 100%">
+                                    <source src="info/oya_videolar/video-3.mp4" type="video/mp4" />
+                                </video>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="empty-space col-xs-b55 col-sm-b110"></div>
+                    <div class="empty-space col-xs-b55 col-sm-b110"></div>
+                    <div class="simple-article large grey">
+                        <img src="info/oya_images/C6.jpg" alt="" style="width: -webkit-fill-available;">
+                    </div>
+                    <div class="empty-space col-xs-b40"></div>
+                    <div class="simple-article small grey text-center blog-light-color">Irmaktan Oya' ya Mektup</div>
+                    <div class="empty-space col-xs-b40"></div>
+                    <p class="typewriter">
+                    <span id="text2" style="background: none;">
+Anneler ve kızları, hep birbirine benzer. Her kız, içinde, yüreğinde annesinin izlerini taşır.
+Onun özüyle mayalanmıştır ruhu, onun kokusu geçmiştir tenine, onun bakışları patlar
+gözlerinde,onun elleri can bulur kendi ellerinde.. annesinden bilinçli hiçbirşeyi öğrenmeye
+çaba göstermemiş bile olsa, yıllar sonra hiç tahmin etmediği bir anda, bir çiçeği vazoya
+yerleştirirken mesela, kendisinde annesini görür kız.. <br>
+Ellerinin bir hareketinde, aynada farkettiği bir bakışında, vücudunun bir duruşunda annesini
+yansıtır. İnkar etmeye çalışması yada kabullenmesi pek bir şeyi değiştirmez, her kız,
+annesinin kızıdır’<br>
+Annem bunu bana yollamıştı zamanında. Benim bir kızım yok belki ama Oya’nın kızı olmak
+ne demek biliyorum.. Oya’nın kızı olmak sımsıcak bir duyguyla görünmeyen bir koruma
+kalkanıyla çepeçevre olmak demek. Oya’nın kızı olmak çok büyük bir sevgiyi ve güveni
+hissetmek demek.. ben Oya’nın kızı olarak kendimi hep güvende hissettim. Biliyordum ki
+annem hep orada her zaman yanımda, Oya benim annem ve en yakın arkadaşım..
+Oya’nın kızı olarak ben inanmayı ve güvenmeyi öğrendim çünkü, Oya bana hep inandı hep
+güvendi yeri geldi üzüldü belki de yıprandı ama benden hiç vazgeçmedi Oya, hep inandı hep
+güvendi..<br>
+Oya’nın kızı olarak ben sevmeyi öğrendim. Annem o kadar inançlıydı ki bana mucizelerin
+olabileceğine inanmayı öğretti, belkide bu yüzden 29 Mart 2017 günü ben başımı yastığa
+annemin uyanacağına yeniden sesini duyacağıma inanarak koydum bir mucize bekledim ve
+son dakikaya kadar olacağına inandım çünkü Oya bana mucizelerin olabileceğini öğretti..
+Babam annemi çok kısa ve net özetlemişti ‘kalbi seninle bir atıyordu’ diyerek. Benim kalbim
+kırık çünkü Oya’nın kalbi artık atmıyor.. cevaplanmamış çok sorum var önümde çok yolum
+var ve korktuğumda beni sarmalayacak bir annem yok artık.. bana Oya’nın kızı olarak onun
+sevgisini, Şefkatini, güvenini ve gülümsemesini yaşatmak kaldı. Benim bir oğlum var ve eğer
+Oya’nın tırnağı kadar olabilirsem onun gurur duyacağı bir evlat yetiştireceğime inanıyorum
+çünkü biliyorum ki Oya bana sonuna kadar inanırdı... br
+30 Mart 2017 günü benim hayatımın en zor günüydü çünkü ben hem annemi hem de en yakın
+arkadaşımı kaybettim.. kendimi tamamen çıplak hissettim Kalkan’ım yok artık ben kendi
+başıma ayakta durmak zorundayım. Ama biliyorum ki ben çok şanslıyım çünkü ben hep
+Oya’nın biricik kızı olacağım... <br>
+                    </span>
+                    </p>
+                    <br>
+                    <div class="simple-article large grey">
+                        <img src="info/oya_images/E10.jpg" alt="" style="width: -webkit-fill-available;">
+                    </div>
+                    <div class="empty-space col-xs-b40"></div>
+                    <div class="simple-article small grey text-center blog-light-color">Mustafa' dan Oya' ya Mektup</div>
+                    <div class="empty-space col-xs-b40"></div>
+                    <p class="typewriter">
+                    <span id="text3" style="background: none;"> <br>
+Oya’m onu tanıdığım ilk günden itibaren hep hayatımın başköşesinde oldu. Birbirimizi öylesine sevdik, birbirimize
+öyle sıkı sıkı sarıldık ki, karşılaştığımız hiçbir engel bu sevgimizi yenemedi, bitiremedi. Aşkımız evrende sonsuza
+kadar var olacak ve yolculuğuna devam edecek. Bundan en ufak şüphem yok. Onu hala ilk günkü aşkla
+seviyorum. <br>
+Oya’cığım çevresine ışık ve neşe saçan bir insandı. Gülüşü, içten kahkahaları ve sesinin melodisi hala
+kulaklarımızda… Onsuzluk o kadar zor ki, bunu sözcüklerle anlatabilmek mümkün değil. Kendisini tanıyan
+herkesin hayatına sıcaklık, merhamet ve sevgi dolu bir dokunuşu olmuştur onun. Bunu pek çok kişinin
+sözlerinden, anlattıklarından ve onu anlatırken sergiledikleri bakışlardan, tavırlardan anlayabilirsiniz. Hiç insan
+ayırt etmemiştir, karşısındakini sosyal, ekonomik, kültürel statüsü ile değil, bir insan olarak görmüştür her zaman.
+Dünya’nın en sabırlı annesi, Irmuş’umun annesi o… Melek anne, anne gibi anne, anne olarak anılmayı gerçekten
+hak eden, çocuğunu hem kollayan hem özgür bırakan, kendi ayakları üzerinde durabilsin diye çabalayan, sevginin
+her sorunu çözeceğini bilerek sabreden, güzel anne… <br>
+O, hayvanları ve doğayı da çok severdi. Üç köpeğimiz ve dört kedimiz bizimle birlikte onun yokluğunu çekiyor
+şimdi; adeta bekliyorlar onu; sanki çıkıp gelecekmiş gibi. En çok da sevgili Vanilya’sı, “beyaz böceği”… Elinde olsa
+tüm muhtaç hayvanlara (ve tabii insanlara) yardım eder, onlara kucak açardı. Orman, ağaç, çiçek, deniz, kısaca
+tüm doğa onun için çok önemli ve değerliydi. Daha geçen yaz onunla Beyler Köyü ormanlarında çam kese
+kurtlarını elimizden geldiğince ağaçlardan toplayıp, çuvallara doldurduk, imha ettik. Ellerimiz, kollarımız
+kaşıntıdan kıpkırmızı oldu. Ama dayanamıyordu güzelim kızılçamları yiyip, kel bırakmalarına… Asırlık ağaçlar
+kuruyacak diye endişeleniyordu. Bu sene bir tane yok o zararlılardan. Sanki isteği kabul oldu, kurtuldular.
+Klasik müzik (ve aslında tüm müzik türlerini) severdi. Piyano çalardı. Pink Floyd, ABBA, Elvis, Julio Iglesias,
+Teoman, Chopin, Beethoven hayranıydı. <br>
+O bir sanatçıydı. Yaptığı resimler, tablolar duruyor hala… El işleri, oyalar, örgüler, etaminler, hepsi onun ince
+ruhunun birer yansıması… <br>
+Dürüst ve net bir insandı. Bunca yıllık birlikteliğimizde bir kez bile imalı bir söz duymadım ondan. Hissettiğini,
+düşündüğünü ya en doğal şekilde doğrudan ifade eder ya da susar, hiçbir şey söylemezdi. Kendisine imalı
+konuşanı da hemen algılar ve müthiş rahatsız olurdu.
+Sevgili Dostlar, <br>
+Böyle bir eşi, sevgiliyi, arkadaşı, dostu kaybetmenin ne kadar zor olduğunu anlatmak mümkün değil. Anıları
+silinmeyecek, onlar hala bizimle, ama işin acı tarafı yeni bir anı olamayacak. Gerçek bir “eş” bulmak kolay değil.
+Bir ömürde bir kere olur en fazla… Onu kaybettiğinizde, bunu anlarsınız ve artık bunun telafisi yoktur. Oya ile
+Mustafa böyle bir çiftti. Birbirleri için yaratılmış iki insan… Oya gittiğine göre şimdi Mustafa’ya anısını
+yaşatmaktan, birlikte yapmak istediklerini, onun izlediğini, gördüğünü umarak, gerçekleştirmeye çalışmaktan
+başka yapacak bir şey kalmıyor. <br>
+Oya Özgüç Aksoy Korusu projesi de onun adının yaşaması ve onun doğa sevgisinin kalıcı işareti olması anlamı
+taşıyor benim için. Umarım gerçekleşir ve sonsuz dek var olur… <br>
+O bir pırlanta idi… <br>
+Sevgi ve Saygılarımla,<br>
+                    </span>
+                    </p>
+                    <br>
+                    <div class="simple-article large grey">
+                        <img src="info/oya_images/C12.jpg" alt="" style="width: -webkit-fill-available;">
+                    </div>
+                    <div class="empty-space col-xs-b40"></div>
+                    <div class="simple-article small grey text-center blog-light-color">Oya' dan Son Mektup</div>
+                    <div class="empty-space col-xs-b40"></div>
+                    <p class="typewriter">
+                    <span id="text4" style="background: none;"> <br>
+                        06 Mart 2017. Akut Lösemi teşhisi koydular bana... Öyle üzgünüm ki...
+Doktor hemen yatmamı istedi hastaneye. Haftaya geleyim dedim,
+Pek bir terslendi. Düşündüm; haklı... En ölümcül hastalıklardan biri
+Bu zaman önemli... O zaman dedim yarın yatayım, zira pijamam
+Bile yok, almam lazım... Sonra bir vedalaşayım sevdiklerimle ne
+zaman/ne kadar görebileceğim bilmiyorum ki... Hayatım altüst
+Çok şaşkınım, inanamıyorum, kabullenmeye çalışıyorum. Bağıra
+Bağıra ağlamak istiyorum. Herkes etrafımda yapamıyorum o yüzden...,<br>
+                    </span>
+                    </p>
+
+                </div>
+                <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+                <script>
+                    function typeWriter(html, elementId, callback) {
+                        const element = document.getElementById(elementId);
+                        let i = 0;
+                        let tag = "";
+                        let writingTag = false;
+
+                        function type() {
+                            if (i < html.length) {
+                                const char = html.charAt(i);
+                                if (char === "<") {
+                                    writingTag = true;
+                                    tag = "<";
+                                } else if (char === ">") {
+                                    writingTag = false;
+                                    tag += ">";
+                                    element.innerHTML += tag;
+                                    tag = "";
+                                } else if (writingTag) {
+                                    tag += char;
+                                } else {
+                                    element.innerHTML += char;
+                                }
+                                i++;
+                                setTimeout(type, 40);
+                            } else if (callback) {
+                                callback();
+                            }
+                        }
+                        type();
+                    }
+
+                    function startTyping() {
+                        let text1 = $("#text1").html();
+                        $("#text1").html('');
+                        let text2 = $("#text2").html();
+                        $("#text2").html('');
+                        let text3 = $("#text3").html();
+                        $("#text3").html('');
+                        let text4 = $("#text4").html();
+                        $("#text4").html('');
+                        typeWriter(text1, "text1", function() {
+                            typeWriter(text2, "text2", function() {
+                                typeWriter(text3, "text3", function() {
+                                    typeWriter(text4, "text4");
+                                });
+                            });
+                        });
+                    }
+
+                    window.onload = startTyping;
+                </script>
+
+                <div class="empty-space col-xs-b55 col-sm-b110"></div>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="type-2 light">
+        <div class="wide-container-fluid">
+            <div class="row">
+                <div class="col-md-6 col-xs-text-center col-md-text-left col-sm-b10 col-md-b0">
+                    <div class="copyright">
+                        <div class="simple-article small grey">
+                            © 2024 All rights reserved .
+                            <div class="developed-by">Development with <i class="fa fa-heartbeat fa-beat"></i> by <a href="https://ripondone.com" target="blank">RipondoneSolutions.</a></div>
+                        </div>
+                    </div>
+                    <div class="empty-space col-xs-b20 col-md-b0"></div>
+                </div>
+                <div class="col-md-6 col-xs-text-center col-md-text-right">
+                    <div class="follow style-1">
+                        <span class="title"><a href="./oyanin-korusuna-katkilar.html">Oyanın Korusuna Katkıda Bulunanlar:</span></a>
+                        <a class="entry" href="./oyanin-korusuna-katkilar.html" style="color: #2b542c"><i class="fa fa-tree fa-beat" style="--fa-animation-duration: 2s;color: #2b542c"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </footer>
+</div>
+
+<script src="js/jquery-2.1.4.min.js"></script>
+<script src="js/swiper.jquery.min.js"></script>
+<script src="js/jquery.mousewheel.min.js"></script>
+<script src="js/global.js"></script>
+
+<script src="js/isotope.pkgd.min.js"></script>
+<script>
+    $(function () {
+        $(window).load(function () {
+
+            var $container = $('.sorting-container').isotope({
+                itemSelector: '.sorting-item',
+                masonry: {
+                    columnWidth: '.grid-sizer'
+                }
+            });
+
+            $('.sorting-menu a').click(function () {
+                if ($(this).hasClass('active')) return false;
+                $(this).parent().parent().find('.active').removeClass('active');
+                $(this).addClass('active');
+                $(this).closest('.sorting-menu').find('.responsive-filtration-title .text').text($(this).text());
+                var filterValue = $(this).attr('data-filter');
+                $container.isotope({filter: filterValue});
+            });
+
+        });
+    });
+</script>
+
+<script src="js/parallax.jquery.js"></script>
+<script>
+    $(function () {
+        $('.poster-3d').parallax({
+            shadow: true,
+            shine: true
+        });
+    });
+</script>
+
+<script src="js/simple-lightbox.min.js"></script>
+<script>
+    $(function () {
+        var lightbox = $('.lightbox').simpleLightbox({
+            disableScroll: false
+        });
+    });
+</script>
+
+
+</body>
+</html>
